@@ -13,3 +13,33 @@ Day folders use `<Language>/<Year>/day-<DD>/`, with two digits for the day.
 
 Elixir umbrella projects use `Elixir/<Year>/apps/day_<N>/` because Mix
 requires each app directory to match its application name.
+
+## Solution index
+
+| Year | Day | Language | Parts |
+| --- | --- | --- | --- |
+| 2015 | 01 | [Elixir](Elixir/2015/apps/day_1/) | 1 |
+| 2015 | 01 | [JavaScript](JS/2015/day-01/) | 1, 2 |
+| 2015 | 02 | [JavaScript](JS/2015/day-02/) | 1 |
+| 2022 | 01 | [Ada](Ada/2022/day-01/) | 2 |
+| 2022 | 01 | [C](C/2022/day-01/) | 1 |
+| 2022 | 02 | [Awk](Awk/2022/day-02/) | 2 |
+| 2022 | 02 | [x86-64 Assembly](x86_64/2022/day-02/) | 1 |
+| 2022 | 03 | [F#](FSharp/2022/day-03/) | 1 |
+| 2022 | 03 | [Java](Java/2022/day-03/) | 2 |
+| 2022 | 04 | [Erlang](Erlang/2022/day-04/) | 1 |
+| 2022 | 04 | [Octave](Octave/2022/day-04/) | 2 |
+| 2022 | 05 | [C++](CPP/2022/day-05/) | 1 |
+| 2022 | 05 | [Go](Golang/2022/day-05/) | 2 |
+| 2022 | 06 | [Fortran](Fortran/2022/day-06/) | 1 |
+| 2022 | 07 | [PHP](PHP/2022/day-07/) | 1 |
+| 2022 | 08 | [Haskell](Haskell/2022/day-08/) | 1 |
+| 2022 | 09 | [VB.NET](VB.Net/2022/day-09/) | 1 |
+| 2022 | 10 | [C#](CSharp/2022/day-10/) | 1 |
+| 2022 | 11 | [Python](Python/2022/day-11/) | 1 |
+| 2022 | 12 | [Perl](Perl/2022/day-12/) | 1 |
+| 2022 | 13 | [Ruby](Ruby/2022/day-13/) | 1 |
+| 2023 | 01 | [Rakudo](Rakudo/2023/day-01/) | 1 |
+| 2024 | 01 | [Elixir](Elixir/2024/apps/day_1/) | 1, 2 |
+| 2024 | 02 | [Elixir](Elixir/2024/apps/day_2/) | 1, 2 |
+| 2024 | 03 | [Elixir](Elixir/2024/apps/day_3/) | 1, 2 |
