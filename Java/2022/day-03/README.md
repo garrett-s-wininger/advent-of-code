@@ -6,10 +6,15 @@ a file containing the items in rucksack compartments, identify the shared
 item in each set of 3 lines, and then output the sum of each group's
 priority.
 
-You can run the program with the following:
+## Requirements
 
-	make
-	java Main
+JDK and Make.
 
-Given that the implementation is in Java, you'll need a working JDK to
-build the code while only the JRE is necessary to run the solution.
+## Run
+
+Run from this directory with the path to your puzzle input file.
+
+```sh
+make
+java Main "/path/to/input.txt"
+```

@@ -6,9 +6,16 @@ provided text file and compare each pair to determine whether they came in
 the right order. Once we figure out which pairs are correct, we can add up
 their indicies to obtain our final answer.
 
-Running the solution can be done with the following:
+## Requirements
 
-    ./main.rb <filepath>
+Ruby.
 
-As this is a Ruby script, you only need a working interpreter on your local
-system in order to run the solution.
+## Run
+
+Run from this directory with the path to your puzzle input file.
+
+```sh
+ruby main.rb "/path/to/input.txt"
+```
+
+Include a blank line after the final packet pair so it is counted.

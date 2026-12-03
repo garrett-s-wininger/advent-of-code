@@ -5,9 +5,14 @@ This folder contains the attempted solution to the seventh Advent of Code
 commands and their output in order to build a picture of the filesystem
 contents and its associated disk usage.
 
-You can run the programming with the following command:
+## Requirements
 
-	php ./main.php
+PHP CLI 7.4 or newer.
 
-The only thing needed on your system is a working version of the PHP
-interpreter.
+## Run
+
+Run from this directory with the path to your puzzle input file.
+
+```sh
+php main.php "/path/to/input.txt"
+```

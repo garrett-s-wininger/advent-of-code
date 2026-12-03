@@ -4,9 +4,14 @@ This folder contains an attempted solution for part 2 of the fourth Advent
 of Code 2022 challenges. In this, we want to find the number of overlapping
 ranges present in a provided input file.
 
-The solution can be run with the following:
+## Requirements
 
-    ./main.m <filepath>
+GNU Octave.
 
-Octave was the chosen language for this portion so you'll need a compatible
-runtime environment if you want to run the script.
+## Run
+
+Run from this directory with the path to your puzzle input file.
+
+```sh
+octave --quiet main.m "/path/to/input.txt"
+```

@@ -5,9 +5,14 @@ Advent of Code. In this, we would like to trace the movement of connected rope
 ends as they move across a bridge. In the end, we should be able to identify
 the number of unique positions that the tail of the rope had visited.
 
-The application can be run with the following:
+## Requirements
 
-    dotnet run input
+.NET SDK with .NET 6.0 targeting and runtime support.
 
-As a .NET application, the .NET runtime is required to be present on the local
-system in order to run the solution.
+## Run
+
+Run from this directory with the path to your puzzle input file.
+
+```sh
+dotnet run -- "/path/to/input.txt"
+```

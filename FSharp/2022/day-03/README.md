@@ -5,9 +5,14 @@ Code 2022 programming challenges. The objective here is to take a file
 containing the items in rucksack compartments and output the priority items
 which are contained in both the left and right compartements.
 
-You can run the program with the following:
+## Requirements
 
-	dotnet run input
+.NET SDK with .NET 6.0 targeting and runtime support.
 
-As far as tooling is concerned, you will need to download the latest dotnet
-version form Microsoft in order to build and run the project.
+## Run
+
+Run from this directory with the path to your puzzle input file.
+
+```sh
+dotnet run -- "/path/to/input.txt"
+```

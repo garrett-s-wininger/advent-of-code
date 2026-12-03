@@ -1,20 +1,21 @@
-# Day3
+# Advent of Code 2024 - Day 3 Mull It Over
 
-**TODO: Add description**
+## Requirements
 
-## Installation
+Elixir 1.17 or newer in the 1.x series, with a compatible Erlang/OTP release.
 
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `day_3` to your list of dependencies in `mix.exs`:
+## Run
 
-```elixir
-def deps do
-  [
-    {:day_3, "~> 0.1.0"}
-  ]
-end
+Run from this directory with the path to your puzzle input file.
+
+```sh
+mix run main.exs "/path/to/input.txt"
 ```
 
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/day_3>.
+## Test
+
+Run this day's tests from this directory.
+
+```sh
+mix test
+```

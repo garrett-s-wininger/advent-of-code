@@ -5,9 +5,14 @@ Advent of Code 2022. In this, we want to read in a heightmap of the surrounding
 area, identify our start and end locations, and then identify a route to the
 desired location in the shortest number of steps possible.
 
-The program can be run with the following:
+## Requirements
 
-    ./main.pl
+Perl 5.30 or newer.
 
-As the solution is implemented in Perl, a working interpreter for the language
-should be all you need to run the solution.
+## Run
+
+Run from this directory with the path to your puzzle input file.
+
+```sh
+perl main.pl "/path/to/input.txt"
+```

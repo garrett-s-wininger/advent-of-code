@@ -5,10 +5,15 @@ Advent of Code Day 1 challenge. In this, we want to read a text file
 containing groups of numbers. We want to sum up each of these and find
 the sum of top 3 highest groups.
 
-To build and run the program you can use the following invocation:
+## Requirements
 
-    make
-    ./main <filepath>
+GNAT (including `gnatmake`) and Make.
 
-As this is implemented in ADA, you will need a version of the GNAT tools for
-GCC to enable ADA compilation.
+## Run
+
+Run from this directory with the path to your puzzle input file.
+
+```sh
+make
+./main "/path/to/input.txt"
+```

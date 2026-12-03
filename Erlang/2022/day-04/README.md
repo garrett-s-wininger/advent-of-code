@@ -5,11 +5,22 @@ of Code 2022 programming challenges. We would like to take in a file, parse
 out the ranges and determine how many of them are overlapping which would
 result in additional work.
 
-You can run the program with the following:
+## Requirements
 
-	erl
-	c(main).
-	main:main(input).
+Erlang/OTP.
 
-The only thing necessary on the system should be to have Erlang installed
-to ensure that the Beam VM is available.
+## Run
+
+Start the Erlang shell from this directory.
+
+```sh
+erl
+```
+
+Compile the module, pass the path to your puzzle input file, and exit the shell.
+
+```erlang
+c(main).
+main:main("/path/to/input.txt").
+q().
+```

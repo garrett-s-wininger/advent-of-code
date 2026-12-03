@@ -5,10 +5,15 @@ This folder contains the attempted solution to the eight Advent of Code
 output the number of trees which are visible from the outside of a
 given grid.
 
-You can run the program with the following commands:
+## Requirements
 
-    ghc main.hs
-    ./main input
+GHC.
 
-The only requirement on your system should be a working GHC compiler
-for Haskell.
+## Run
+
+Run from this directory with the path to your puzzle input file.
+
+```sh
+ghc main.hs
+./main "/path/to/input.txt"
+```

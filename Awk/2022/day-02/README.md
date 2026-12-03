@@ -6,9 +6,14 @@ rock-paper-scissors strategies and output the overall score according to the
 provided moves list which includes the opponent's move and the way in which
 the round needs to end.
 
-You can run the program with the following invocation:
+## Requirements
 
-	./main.awk <filepath>
+Awk.
 
-No additional tools should be necessary unless your system does not include a
-working version of AWK.
+## Run
+
+Run from this directory with the path to your puzzle input file.
+
+```sh
+awk -f main.awk "/path/to/input.txt"
+```
