@@ -9,11 +9,7 @@ the actual solution folders for individual day attempts. The structure was
 chosen in an attempt to make it easiest to look at languages of interest, rather
 than solutions for specific years.
 
-A rough diagram of the structure is below:
+Day folders use `<Language>/<Year>/day-<DD>/`, with two digits for the day.
 
-```
-Programming Languages
-\_Years
-  \_Days
-    \_Source
-```
+Elixir umbrella projects use `Elixir/<Year>/apps/day_<N>/` because Mix
+requires each app directory to match its application name.
