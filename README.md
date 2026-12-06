@@ -39,6 +39,19 @@ dotnet build AdventOfCode.sln
 
 See the individual run guides in the solution index for puzzle input commands.
 
+## Linting
+
+Install [prek](https://prek.j178.dev/installation/) and run these commands from
+the repository root to enable the Git hook and check all tracked files.
+
+```sh
+prek install
+prek run --all-files
+```
+
+The hook fixes trailing whitespace and final newlines, checks YAML, JSON, TOML,
+and XML syntax, guards against large added files, and runs Ruff on Python code.
+
 ## Solution index
 
 | Year | Day | Language | Parts |

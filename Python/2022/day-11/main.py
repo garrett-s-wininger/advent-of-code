@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 
 import sys
-from typing import Callable, List, TextIO
+from collections.abc import Callable
+from typing import TextIO
 
 
 class Monkey:
     def __init__(
         self,
-        items: List[int],
+        items: list[int],
         operation: Callable[[int], int],
         test: Callable[[int], int],
     ) -> None:
@@ -17,7 +18,7 @@ class Monkey:
         self.test = test
 
 
-def parse_items(line: str) -> List[int]:
+def parse_items(line: str) -> list[int]:
     return [int(item) for item in line.split("Starting items: ")[-1].split(", ")]
 
 
@@ -38,7 +39,7 @@ def parse_operation(line: str) -> Callable[[int], int]:
         return lambda x: x
 
 
-def parse_test(lines: List[str]) -> Callable[[int], int]:
+def parse_test(lines: list[str]) -> Callable[[int], int]:
     divisor = int(lines[0].split("divisible by ")[-1])
     true_destination = int(lines[1].split("throw to monkey ")[-1])
     false_destination = int(lines[2].split("throw to monkey ")[-1])
@@ -46,8 +47,8 @@ def parse_test(lines: List[str]) -> Callable[[int], int]:
     return lambda x: true_destination if x % divisor == 0 else false_destination
 
 
-def read_monkeys(input_file: TextIO) -> List[Monkey]:
-    monkeys: List[Monkey] = []
+def read_monkeys(input_file: TextIO) -> list[Monkey]:
+    monkeys: list[Monkey] = []
     lines = input_file.readlines()
 
     for x in range(0, len(lines), 7):
