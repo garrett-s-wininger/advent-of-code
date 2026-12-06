@@ -6,7 +6,6 @@ int main(int argc, char **argv) {
   FILE* file = NULL;
   char* line = NULL;
   size_t len = 0;
-  size_t read = 0;
   unsigned int sum = 0;
   unsigned int max = 0;
 
@@ -22,20 +21,21 @@ int main(int argc, char **argv) {
     return EXIT_FAILURE;
   }
 
-  while ((read = getline(&line, &len, file)) != -1) {
-    if (line[read - 1] == '\n') {
-       line[read - 1] = '\0';
-    }
-
-    if (read > 1) {
+  while (getline(&line, &len, file) != -1) {
+    if (line[strspn(line, " \t\r\n")] != '\0') {
       sum += atoi(line);
-    } else {
-      if (sum > max) {
-        max = sum;
-      }
-
-      sum = 0;
+      continue;
     }
+
+    if (sum > max) {
+      max = sum;
+    }
+
+    sum = 0;
+  }
+
+  if (sum > max) {
+    max = sum;
   }
 
   printf("Max: %d\n", max);

@@ -21,9 +21,9 @@ node main.js '(()'
 
 ## Test
 
-Run from this directory.
+Run from [`JS/2015`](../README.md).
 
 ```sh
 npm ci
-npm test
+npm test -- day-01
 ```

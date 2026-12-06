@@ -39,24 +39,14 @@ def compare_packets(first, second)
     end
 end
 
-line_number = 0
-pair_idx = 1
-pair = [nil, nil]
 ordered_pairs = []
+packet_lines = File.foreach(ARGV[0]).lazy.reject { |line| line.strip.empty? }
 
-File.open(ARGV[0]).each do |line|
-    line_number += 1
+packet_lines.each_slice(2).with_index(1).each do |(first, second), pair_idx|
+    next unless second
 
-    if line_number % 3 == 0
-        if compare_packets(pair[0], pair[1]) == :less
-            ordered_pairs.push pair_idx
-        end
-
-        pair_idx += 1
-    elsif line_number % 3 == 1
-        pair[0] = eval line
-    else
-        pair[1] = eval line
+    if compare_packets(eval(first), eval(second)) == :less
+        ordered_pairs.push pair_idx
     end
 end
 

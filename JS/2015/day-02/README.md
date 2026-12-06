@@ -13,7 +13,7 @@ Run from this directory with the path to your puzzle input file.
 node main.js "/path/to/input.txt"
 ```
 
-Use one set of dimensions per line and omit the final newline. An empty line produces `NaN`.
+Use one set of dimensions per line. Blank lines are ignored.
 
 You can also pass a single input string.
 
@@ -23,9 +23,9 @@ node main.js '2x3x4'
 
 ## Test
 
-Run from this directory.
+Run from [`JS/2015`](../README.md).
 
 ```sh
 npm ci
-npm test
+npm test -- day-02
 ```

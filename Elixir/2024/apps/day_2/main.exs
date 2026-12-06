@@ -1,15 +1,10 @@
-data = System.argv
-|> hd
-|> File.read!
-|> String.split("\n")
-|> Enum.map(fn data -> String.split(data, " ") end)
-|> Enum.reverse
-|> tl
-|> Enum.reverse
-|> Enum.map(
-  fn values -> Enum.map(
-    values,
-    &String.to_integer/1)
+data =
+  System.argv()
+  |> hd()
+  |> File.read!()
+  |> String.split("\n", trim: true)
+  |> Enum.map(fn report ->
+    report |> String.split() |> Enum.map(&String.to_integer/1)
   end)
 
 IO.puts("===== PART 1 =====")

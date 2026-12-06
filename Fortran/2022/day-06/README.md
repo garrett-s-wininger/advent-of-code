@@ -2,9 +2,7 @@
 
 ## Requirements
 
-CMake 3.13 or newer and Make for the commands below. The root project uses C
-and Fortran compilers, a C++20 compiler, and a GNU-compatible assembler and
-linker on x86-64 Linux.
+CMake 3.13 or newer, Make, and a Fortran 2008 toolchain.
 
 ## Run
 
@@ -12,7 +10,7 @@ Run from the repository root with the path to your puzzle input file.
 
 ```sh
 build_dir="$(mktemp -d)"
-cmake -S . -B "$build_dir"
+cmake -S Fortran -B "$build_dir"
 cmake --build "$build_dir" --target day_6
-"$build_dir/Fortran/2022/day_6" "/path/to/input.txt"
+"$build_dir/2022/day_6" "/path/to/input.txt"
 ```

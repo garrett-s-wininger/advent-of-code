@@ -18,4 +18,4 @@ Run from this directory with the path to your puzzle input file.
 ruby main.rb "/path/to/input.txt"
 ```
 
-Include a blank line after the final packet pair so it is counted.
+Use one packet per line. Blank lines are ignored.

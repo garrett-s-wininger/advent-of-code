@@ -14,6 +14,31 @@ Day folders use `<Language>/<Year>/day-<DD>/`, with two digits for the day.
 Elixir umbrella projects use `Elixir/<Year>/apps/day_<N>/` because Mix
 requires each app directory to match its application name.
 
+## CMake builds
+
+Build all four CMake projects from the repository root.
+
+```sh
+build_dir="$(mktemp -d)"
+cmake -S . -B "$build_dir"
+cmake --build "$build_dir"
+```
+
+To build a single language, pass `C`, `CPP`, `Fortran`, or `x86_64` to
+`-S` and use a fresh build directory. The run guides below list the
+requirements and commands for each solution.
+
+## .NET builds
+
+Use a .NET SDK with .NET 6.0 targeting support to build the C#, F#, and VB.NET
+projects together from the repository root.
+
+```sh
+dotnet build AdventOfCode.sln
+```
+
+See the individual run guides in the solution index for puzzle input commands.
+
 ## Solution index
 
 | Year | Day | Language | Parts |

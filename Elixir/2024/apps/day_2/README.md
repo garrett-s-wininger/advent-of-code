@@ -12,7 +12,7 @@ Run from this directory with the path to your puzzle input file.
 mix run main.exs "/path/to/input.txt"
 ```
 
-End the final report with a newline so it is counted.
+Use one report per line. Blank lines are ignored.
 
 ## Test
 

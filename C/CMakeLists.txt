@@ -1,4 +1,4 @@
-project(advent_of_code_c)
-enable_language(C)
+cmake_minimum_required(VERSION 3.12)
+project(advent_of_code_c LANGUAGES C)
 
 add_subdirectory(2022)
