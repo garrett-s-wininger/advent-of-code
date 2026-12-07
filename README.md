@@ -60,6 +60,7 @@ Install the relevant toolchain before running a language's check.
 | JavaScript | ESLint across all years | Node.js 24 or newer and `npm ci` in [JS/](JS/) |
 | Elixir | `mix format --check-formatted` | Elixir and Erlang/OTP |
 | Go | `gofmt` and `go vet` | Go |
+| Rust | rustfmt and Clippy across the workspace | rustup and the [Rust workspace](Rust/) |
 | C and C++ | Standalone CMake builds with compiler warnings as errors | CMake, Make, and a GCC- or Clang-compatible toolchain |
 | C#, F#, and VB.NET | Project and solution builds with compiler warnings as errors | .NET SDK with .NET 6.0 targeting support |
 
