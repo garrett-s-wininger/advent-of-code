@@ -2,8 +2,8 @@
 
 ## Requirements
 
-Node.js, plus npm for the tests. The [year's Nix shell](../shell.nix) provides
-Node.js 20.
+Node.js 24 or newer, plus npm for the tests. The [JavaScript Nix shell](../../shell.nix)
+provides Node.js 24.
 
 ## Run
 
@@ -21,9 +21,9 @@ node main.js '(()'
 
 ## Test
 
-Run from [`JS/2015`](../README.md).
+Run from [`JS/`](../../README.md).
 
 ```sh
 npm ci
-npm test -- day-01
+npm test -- 2015/day-01
 ```

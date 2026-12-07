@@ -1,4 +1,4 @@
 # Used by "mix format"
 [
-  inputs: ["{mix,.formatter}.exs", "{config,lib,test}/**/*.{ex,exs}"]
+  inputs: ["{main,mix,.formatter}.exs", "{config,lib,test}/**/*.{ex,exs}"]
 ]

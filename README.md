@@ -52,6 +52,22 @@ prek run --all-files
 The hook fixes trailing whitespace and final newlines, checks YAML, JSON, TOML,
 and XML syntax, guards against large added files, and runs Ruff on Python code.
 
+Language-specific hooks run when matching source or project files change.
+Install the relevant toolchain before running a language's check.
+
+| Language | Check | Setup |
+| --- | --- | --- |
+| JavaScript | ESLint across all years | Node.js 24 or newer and `npm ci` in [JS/](JS/) |
+| Elixir | `mix format --check-formatted` | Elixir and Erlang/OTP |
+| Go | `gofmt` and `go vet` | Go |
+| C and C++ | Standalone CMake builds with compiler warnings as errors | CMake, Make, and a GCC- or Clang-compatible toolchain |
+| C#, F#, and VB.NET | Project and solution builds with compiler warnings as errors | .NET SDK with .NET 6.0 targeting support |
+
+Elixir, Go, and .NET checks locate the project for each changed file. Add new
+native targets to the language's CMake project so the build check sees them.
+
+Run `prek run <hook-id> --all-files` to check a single language.
+
 ## Solution index
 
 | Year | Day | Language | Parts |

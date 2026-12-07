@@ -8,13 +8,15 @@ data =
   end)
 
 IO.puts("===== PART 1 =====")
+
 data
 |> Enum.filter(&Day2.is_safe?/1)
-|> Enum.count
-|> IO.inspect
+|> Enum.count()
+|> IO.inspect()
 
 IO.puts("\n===== PART 2 =====")
+
 data
 |> Enum.filter(&Day2.can_make_safe?/1)
-|> Enum.count
-|> IO.inspect
+|> Enum.count()
+|> IO.inspect()

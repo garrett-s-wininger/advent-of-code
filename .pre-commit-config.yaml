@@ -16,3 +16,41 @@ repos:
     hooks:
       - id: ruff-check
         types_or: [python, pyi]
+  - repo: local
+    hooks:
+      - id: eslint
+        name: Lint JavaScript
+        entry: npm --prefix JS run lint
+        language: system
+        files: '^JS/.*\.(c?js|mjs|json)$'
+        pass_filenames: false
+      - id: mix-format
+        name: Check Elixir formatting
+        entry: sh scripts/check-projects.sh elixir
+        language: system
+        files: '^Elixir/.*\.(exs?|lock)$'
+        require_serial: true
+      - id: go-check
+        name: Check Go formatting and run go vet
+        entry: sh scripts/check-projects.sh go
+        language: system
+        files: '^Golang/.*\.(go|mod|sum)$'
+        require_serial: true
+      - id: cmake-c-check
+        name: Build C with compiler warnings
+        entry: sh scripts/check-cmake.sh C
+        language: system
+        files: '^(C/(.*\.(c|h)|(.*/)?CMakeLists\.txt)|scripts/check-cmake\.sh)$'
+        pass_filenames: false
+      - id: cmake-cpp-check
+        name: Build C++ with compiler warnings
+        entry: sh scripts/check-cmake.sh CPP
+        language: system
+        files: '^(CPP/(.*\.(cpp|cc|cxx|h|hpp)|(.*/)?CMakeLists\.txt)|scripts/check-cmake\.sh)$'
+        pass_filenames: false
+      - id: dotnet-check
+        name: Build .NET with compiler warnings as errors
+        entry: sh scripts/check-projects.sh dotnet
+        language: system
+        files: '^(AdventOfCode\.sln|(CSharp|FSharp|VB\.Net)/.*\.(cs|fs|vb|csproj|fsproj|vbproj))$'
+        require_serial: true

@@ -12,7 +12,9 @@ defmodule Day2 do
 
   defp calculate_differences(lhs, [head | tail], acc) do
     calculate_differences(
-      head, tail, List.insert_at(acc, Enum.count(acc), -1 * (lhs - head))
+      head,
+      tail,
+      List.insert_at(acc, Enum.count(acc), -1 * (lhs - head))
     )
   end
 
