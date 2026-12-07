@@ -24,6 +24,12 @@ repos:
         language: system
         files: '^JS/.*\.(c?js|mjs|json)$'
         pass_filenames: false
+      - id: typescript
+        name: Type-check TypeScript
+        entry: npm --prefix JS run typecheck
+        language: system
+        files: '^JS/(.*\.(ts|mts|cts)|tsconfig\.json|package(-lock)?\.json)$'
+        pass_filenames: false
       - id: mix-format
         name: Check Elixir formatting
         entry: sh scripts/check-projects.sh elixir

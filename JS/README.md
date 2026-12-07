@@ -1,4 +1,4 @@
-# Advent of Code in JavaScript
+# Advent of Code in JavaScript and TypeScript
 
 ## Requirements
 
@@ -21,3 +21,18 @@ For individual run and test commands, see [2015 Day 1](2015/day-01/) and
 
 Run `npm run lint` from this directory after `npm ci`. New year and day folders
 under `JS/` share this setup.
+
+## TypeScript
+
+Run `npm run typecheck` after `npm ci`. The shared `tsconfig.json` checks
+TypeScript files across all years. Node.js runs the source directly and
+strips erasable types at runtime. Use `.mts` for ES modules and include the
+file extension in local imports.
+
+Name TypeScript Jest tests `*.test.mts` and import test functions from
+`@jest/globals` for editor completion and type checking. Run them together
+with the JavaScript suites using `npm test`.
+
+```sh
+node 2026/day-02/main.mts "/path/to/input.txt"
+```

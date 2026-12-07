@@ -58,6 +58,7 @@ Install the relevant toolchain before running a language's check.
 | Language | Check | Setup |
 | --- | --- | --- |
 | JavaScript | ESLint across all years | Node.js 24 or newer and `npm ci` in [JS/](JS/) |
+| TypeScript | Strict type checking with `tsc` across all years | Node.js 24 or newer and `npm ci` in [JS/](JS/) |
 | Elixir | `mix format --check-formatted` | Elixir and Erlang/OTP |
 | Go | `gofmt` and `go vet` | Go |
 | Rust | rustfmt and Clippy across the workspace | rustup and the [Rust workspace](Rust/) |
