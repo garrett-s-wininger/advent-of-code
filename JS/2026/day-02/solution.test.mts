@@ -1,5 +1,25 @@
 import { describe, expect, test } from '@jest/globals';
-import { solve, type Waypoint } from './solution.mts';
+import { rearrangeForDistance, solve, type Waypoint } from './solution.mts';
+
+describe('rearrangeForDistance', () => {
+    test('should not alter an empty program', () => {
+        let program: Waypoint[] = [];
+
+        rearrangeForDistance(program, 'r');
+        expect(program).toEqual([]);
+    });
+
+    test.each([
+        { program: ['v', 'r', 'v', 'b', 'v', 'g'], start: 'r', expected: ['r', 'v', 'v', 'v', 'b', 'g'] },
+        { program: ['g', 'r', 'o', 'o', 'v', 'y', 'y', 'o', 'y', 'o'], start: 'r', expected: ['r', 'v', 'g', 'y', 'y', 'y', 'o', 'o', 'o', 'o'] },
+    ] satisfies { program: Waypoint[]; start: Waypoint; expected: Waypoint[] }[])(
+        "should rearrange $program starting from $start to $expected",
+        ({ program, start, expected }) => {
+            rearrangeForDistance(program, start);
+            expect(program).toEqual(expected);
+        }
+    );
+});
 
 describe('solve', () => {
     test('should return 0 for empty input', () => {

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 import fs from "fs";
-import { solve, WAYPOINTS } from "./solution.mts";
+import { rearrangeForDistance, solve, WAYPOINTS } from "./solution.mts";
 
 const args = process.argv;
 
@@ -29,4 +29,7 @@ const program = Array.from(data, (char, index) => {
     return waypoint;
 });
 
-console.log(`Robot travelled a distance of: ${solve(program, 'r')} unit(s) from a Red waypoint.`);
+console.log(`Robot travelled a distance of: ${solve(program, 'r')} unit(s).`);
+
+rearrangeForDistance(program, 'r');
+console.log(`With optimized distance, robot travelled: ${solve(program, 'r')} unit(s).`);

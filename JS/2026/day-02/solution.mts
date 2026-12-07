@@ -1,34 +1,38 @@
 export const WAYPOINTS = ['r', 'o', 'y', 'g', 'b', 'v'] as const;
 export type Waypoint = (typeof WAYPOINTS)[number];
 
-export function solve(program: Waypoint[], start: Waypoint): number {
-    const waypoints: Waypoint[] = ['r', 'o', 'y', 'g', 'b', 'v'];
+export function rearrangeForDistance(program: Waypoint[], start: Waypoint): void {
+    const histogram = new Map<Waypoint, number>();
+    for (const waypoint of program) {
+        histogram.set(waypoint, (histogram.get(waypoint) || 0) + 1);
+    }
 
-    let currentWaypointIndex = (() => {
-        switch (start) {
-            case 'r':
-                return 0;
-            case 'o':
-                return 1;
-            case 'y':
-                return 2;
-            case 'g':
-                return 3;
-            case 'b':
-                return 4;
-            case 'v':
-                return 5;
+    const waypointIndex = WAYPOINTS.findIndex((value) => value === start);
+    let programIndex = 0;
+
+    const waypointTraversal = [
+        ...WAYPOINTS.slice(0, waypointIndex + 1).reverse(),
+        ...WAYPOINTS.slice(waypointIndex + 1).reverse()
+    ];
+
+    for (const waypoint of waypointTraversal) {
+        const count = histogram.get(waypoint) ?? 0;
+        for (let i = 0; i < count; i++) {
+            program[programIndex++] = waypoint;
         }
-    })();
+    }
+}
 
+export function solve(program: Waypoint[], start: Waypoint): number {
+    let currentWaypointIndex = WAYPOINTS.findIndex((value) => value === start);
     let distanceTravelled = 0;
     let programCounter = 0;
 
     while (programCounter < program.length) {
         distanceTravelled += 1;
-        currentWaypointIndex = (currentWaypointIndex + 1) % waypoints.length;
+        currentWaypointIndex = (currentWaypointIndex + 1) % WAYPOINTS.length;
 
-        if (waypoints[currentWaypointIndex] === program[programCounter]) {
+        if (WAYPOINTS[currentWaypointIndex] === program[programCounter]) {
             programCounter++;
         }
     }
